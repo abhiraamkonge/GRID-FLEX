@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hero Section</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background: #111;
+  }
+
+  /* MAIN HERO CONTAINER (GRID) */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+  }
+
+  /* LEFT SIDE (FLEX CONTENT) */
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+    background: linear-gradient(135deg, #ff4ecd, #7a5cff);
+    color: white;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+
+  .hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+  }
+
+  .hero-text button {
+    padding: 12px 25px;
+    border: none;
+    background: #00f5d4;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+  }
+
+  .hero-text button:hover {
+    background: #ffe66d;
+  }
+
+  /* RIGHT SIDE "IMAGE" */
+  .hero-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top, #00f5d4, #0096ff);
+    position: relative;
+  }
+
+  /* FAKE HERO FIGURE USING 3rd DIV */
+  .shape {
+    width: 250px;
+    height: 350px;
+    background: linear-gradient(180deg, #ffe66d, #ff6b6b);
+    border-radius: 50% 50% 40% 40%;
+    box-shadow: 0 0 40px rgba(255,255,255,0.5);
+    position: relative;
+  }
+
+  /* ADD SOME ABSTRACT STYLE */
+  .shape::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: #7a5cff;
+    border-radius: 50%;
+    top: -40px;
+    left: 60px;
+  }
+
+  .shape::after {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background: #00f5d4;
+    border-radius: 50%;
+    bottom: -20px;
+    right: -30px;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-text">
+    <h1>Bright Hero Section</h1>
+    <p>Create stunning layouts using Flexbox and Grid with pure CSS.</p>
+    <button>Get Started</button>
+  </div>
+
+  <div class="hero-image">
+    <div class="shape"></div>
+  </div>
+</div>
+
+</body>
+</html>
